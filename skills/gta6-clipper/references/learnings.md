@@ -9,17 +9,16 @@ likes, subscribers gained per Short). Newest lessons first. Apply them on top of
 - Miss: streamers praising graphics, interiors, "it looks like a movie", 30 FPS talk. Boring for strangers,
   even when the streamer sounds excited. Keep these at 6 or below.
 
-## From YouTube stats (updated 2026-11-24, 10 Shorts, only 3 with 50+ views: small sample)
-- SHORT WINS. The breakout is 16 s (Rubius sees a shark alone at sea): 5,120 views, 75.7% watched,
-  32 likes, 3 subs. Clips of 55-60 s kept 16-66% and got at most 120 views. Aim for 15-30 s: cut to the
-  single strongest beat (setup of 2-3 s max, then the payoff) and end right after the reaction.
-- HOOK IN SECOND 1. The shark Short starts at 139% (people rewatch it: it loops). The 57 s orca Short lost
-  26% by second 5 and half its viewers by second 14 because it opens on build-up. Start on the scary /
-  absurd image itself, never on the explanation.
-- VISUAL, INSTANTLY READABLE DANGER OR ABSURDITY (a shark, a monster, a crash) beats "story" moments that
-  need words to understand (missions, being scammed, mysteries explained over a minute).
-- Kai Cenat (59 s, "misterio secreto") held 46% to the end once past second 33: English streamers can work
-  when the moment is visual. Keep them if the clip reads without words.
-- Titles: never repeat the name ("Rubius: Rubius..."); one short line, name + the absurd thing
-  (e.g. "Rubius ve un tiburón en mitad del mar en GTA 6").
-- Not enough data yet on publish slot, streamer or category: re-check when 20+ Shorts have 50+ views.
+## From YouTube stats (updated 2026-11-25, 11 Shorts, 4 with 50+ views: still a small sample)
+- DANGER / MYSTERY YOU CAN SEE WINS. Top 2: Rubius alone at sea with a shark (16 s): 8,191 views, 75% watched,
+  42 likes, 4 subs; Kai Cenat finds a secret mystery (59 s): 1,372 views, 59% watched, 18 likes. Both show
+  something threatening or unexplained on screen from the first second. Missions/story clips (orca, being
+  scammed, shop chase) stay under 150 views with 38-50% watched.
+- LENGTH: 15-30 s is the default. Long only works when the mystery keeps building on screen (Kai held 46% to the
+  end once past second 33). A long build-up with talk loses half the viewers by second 14 (orca, 57 s).
+- HOOK IN SECOND 1: the shark Short loops (139% at second 1). Start on the scary / absurd image, never on the
+  explanation.
+- English streamers can work when the moment is visual (Kai Cenat is #2): keep them for visual moments.
+- Titles: name once + the threat/mystery ("Rubius ve un tiburón en mitad del mar"). Never "Name: Name ...",
+  never the upload date as title.
+- Not enough data yet on publish slot or category beyond this: re-check at 20+ Shorts with 50+ views.
