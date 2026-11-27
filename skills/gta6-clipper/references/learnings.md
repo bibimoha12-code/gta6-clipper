@@ -9,16 +9,16 @@ likes, subscribers gained per Short). Newest lessons first. Apply them on top of
 - Miss: streamers praising graphics, interiors, "it looks like a movie", 30 FPS talk. Boring for strangers,
   even when the streamer sounds excited. Keep these at 6 or below.
 
-## From YouTube stats (updated 2026-11-25, 11 Shorts, 4 with 50+ views: still a small sample)
-- DANGER / MYSTERY YOU CAN SEE WINS. Top 2: Rubius alone at sea with a shark (16 s): 8,191 views, 75% watched,
-  42 likes, 4 subs; Kai Cenat finds a secret mystery (59 s): 1,372 views, 59% watched, 18 likes. Both show
-  something threatening or unexplained on screen from the first second. Missions/story clips (orca, being
-  scammed, shop chase) stay under 150 views with 38-50% watched.
-- LENGTH: 15-30 s is the default. Long only works when the mystery keeps building on screen (Kai held 46% to the
-  end once past second 33). A long build-up with talk loses half the viewers by second 14 (orca, 57 s).
-- HOOK IN SECOND 1: the shark Short loops (139% at second 1). Start on the scary / absurd image, never on the
-  explanation.
-- English streamers can work when the moment is visual (Kai Cenat is #2): keep them for visual moments.
-- Titles: name once + the threat/mystery ("Rubius ve un tiburón en mitad del mar"). Never "Name: Name ...",
-  never the upload date as title.
-- Not enough data yet on publish slot or category beyond this: re-check at 20+ Shorts with 50+ views.
+## From YouTube stats (updated 2026-11-27, 15 Shorts, 4 past 1,000 views)
+- WHAT HITS: 4 of 15 Shorts passed 1k views and all show a visual payoff from second 1: shark at sea
+  (Rubius, 16 s, 8,543 views, 75%), crash in an illegal race (Vegetta, 31 s, 1,153 views, 76%), the pet snake
+  laid eggs (IlloJuan, 29 s, 1,379 views, 63%), secret mystery (Kai Cenat, 59 s, 1,436 views, 59%). Story /
+  mission / explanation clips stay under 170 views (orca, scam, shop chase).
+- LENGTH: 3 of the 4 hits are 16-31 s. Default 15-30 s; go longer only when the mystery keeps building on screen.
+- HOOK IN SECOND 1: start on the image (fin, crash, eggs), never on the explanation; a long talky build-up loses
+  half the viewers by second 14.
+- TITLES: two hits used a curiosity line + emoji with no name ("Nos han reventado 💥 ¿Ganaríais vosotros?",
+  "En este juego han pensado en TODO 🥚 ¿Lo sabíais?"), two used name + the thing ("Rubius ve un tiburón en
+  mitad del mar"). Both work; never "Name: Name ..." nor the upload date. Keep titles short and concrete.
+- English streamers work when the moment is visual (Kai Cenat).
+- Still too few Shorts to judge publish slot or streamer: re-check at 30+ Shorts.
